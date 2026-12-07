@@ -32,6 +32,7 @@ Download the Missing Migrants CSV from Kaggle, place it beside `analysis.ipynb`,
 
 - analysis.ipynb — the analysis notebook (outputs cleared, no local paths).
 - README.md — this file.
+- `WhatsApp Image 2026-12-08 at 12.24.52 AM.jpeg` — the banner image above.
 
 ## Notes
 
