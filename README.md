@@ -1,3 +1,5 @@
+![Deaths and disappearances recorded by region, 2014-2021](<WhatsApp Image 2026-12-08 at 12.24.52 AM.jpeg>)
+
 # Missing Migrants Analysis
 
 What patterns exist in migrant deaths and disappearances?
