@@ -47,11 +47,11 @@ pip install pandas numpy matplotlib seaborn kagglehub jupyter
 jupyter notebook analysis.ipynb
 ```
 
-Cell 7 calls `kagglehub.dataset_download("snocco/missing-migrants-project")` and cell 8 reads `MM_14_21.csv` from the folder it returns. The dataset is public, so no Kaggle account or API token is needed.
+Cell 7 calls `kagglehub.dataset_download("snocco/missing-migrants-project")` and cell 8 reads `MM_14_21.csv` from the folder it returns. The dataset is public, so no Kaggle account or API token is needed. The final four cells print the numbers quoted above.
 
 ## Contents
 
-- `analysis.ipynb` — the analysis notebook (outputs cleared, no local paths).
+- `analysis.ipynb` — the analysis notebook, saved with its outputs. The last cells print the region, route, cause and yearly tables the main finding is read from.
 - `README.md` — this file.
 - `WhatsApp Image 2026-12-08 at 12.24.52 AM.jpeg` — the banner image above.
 
