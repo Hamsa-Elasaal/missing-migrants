@@ -1,4 +1,4 @@
-![Deaths and disappearances recorded by region, 2014-2021](<WhatsApp Image 2026-12-08 at 12.24.52 AM.jpeg>)
+![Deaths and disappearances recorded by region, 2014-2021](missing-migrants-banner.jpeg)
 
 # Missing Migrants Analysis
 
@@ -53,7 +53,7 @@ Cell 7 calls `kagglehub.dataset_download("snocco/missing-migrants-project")` and
 
 - `analysis.ipynb` — the analysis notebook, saved with its outputs. The last cells print the region, route, cause and yearly tables the main finding is read from.
 - `README.md` — this file.
-- `WhatsApp Image 2026-12-08 at 12.24.52 AM.jpeg` — the banner image above.
+- `missing-migrants-banner.jpeg` — the banner image above.
 
 ## Notes
 
